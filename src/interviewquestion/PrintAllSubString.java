@@ -1,0 +1,17 @@
+package interviewquestion;
+
+public class PrintAllSubString {
+
+	public static void main(String[] args) {
+		String str="abc";
+		printSubstring(str);
+	}	
+	public static void printSubstring(String str) {
+		for(int i=0;i<str.length();i++) {
+			for(int j=i+1;j<str.length();j++) {
+				System.out.println(str.substring(i, j));
+			}
+		}
+	}
+
+}

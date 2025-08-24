@@ -1,0 +1,10 @@
+<suite name="Smoke Suite">
+	<test name="Smoke test">
+		<classes>
+			<class name="testng_fw.FacebookTestng"/>
+			<class name="testng_fw.AnnotationWithSoftAssert"/>
+			<class name="testng_fw.AnnotationWithHardAssert"/>	
+		</classes>
+	</test>
+	
+</suite>

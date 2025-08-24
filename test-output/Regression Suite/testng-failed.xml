@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Regression Suite]">
+  <test thread-count="5" name="Regression test(failed)">
+    <classes>
+      <class name="testng_fw.AnnotationWithHardAssert">
+        <methods>
+          <include name="closeApp"/>
+          <include name="lunchApp"/>
+          <include name="testc2"/>
+        </methods>
+      </class> <!-- testng_fw.AnnotationWithHardAssert -->
+    </classes>
+  </test> <!-- Regression test(failed) -->
+</suite> <!-- Failed suite [Regression Suite] -->

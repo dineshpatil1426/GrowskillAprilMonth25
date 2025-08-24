@@ -1,0 +1,8 @@
+<suite name="Regression Suite">
+	<test name="Regression test">
+		<classes>
+			<class name="testng_fw.FacebookWithDataProviderExcel"/>
+		</classes>
+	</test>
+	
+</suite>
